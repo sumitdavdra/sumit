@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RadioButtonExample</string>
+    <string name="kotlin">Kotlin</string>
+    <string name="java">Java</string>
+    <string name="dart">Dart</string>
+    <string name="submit">Submit</string>
+</resources>
